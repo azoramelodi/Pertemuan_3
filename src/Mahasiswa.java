@@ -29,6 +29,7 @@ public class Mahasiswa {
         dataSet1.add("Rina");
         dataSet1.add("Rina");
 
+
         dataSet.remove("budi");
 
         System.out.println("Data Set: " + dataSet1);
